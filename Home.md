@@ -4,7 +4,7 @@ Welcome to the tec-line-follower-cnc wiki!
 
 ## Acknowledgement 
 
-Sean Justin, 2021, 15yo year 10 student, thought of this without seeking any source. of course others have done it but it a compliment to know young ppl can dream up solutions like the experts.
+Sean Justin, 2021, 15yo year 10 student, thought of this without seeking any source. of course others have done it but it a compliment to know young ppl can dream up solutions like the experts. Proud of you son.
 
 ## Ref
 
