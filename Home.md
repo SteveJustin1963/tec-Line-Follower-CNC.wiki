@@ -1,4 +1,4 @@
-Welcome to the tec-line-follower-cnc wiki!
+Welcome to the tec-Line-Follower-CNC wiki!
 
 
 
